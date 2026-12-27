@@ -1,0 +1,150 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px 96px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 0;
+  font-size: 0.95rem;
+}
+
+.top a:first-child {
+  font-weight: 700;
+}
+
+.top a:last-child {
+  color: var(--mind-dim);
+}
+
+.post {
+  padding-top: clamp(32px, 8vw, 72px);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.post h1 {
+  font-size: clamp(2.5rem, 9vw, 4rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.lede {
+  margin: 24px 0 16px;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.post time {
+  color: var(--mind-dim);
+  font-size: 0.95rem;
+}
+
+.post h2 {
+  margin: 64px 0 16px;
+  font-size: 1.75rem;
+  line-height: 1.15;
+  scroll-margin-top: 24px;
+}
+
+.post p {
+  margin: 16px 0;
+}
+
+.post ol,
+.post ul {
+  margin: 16px 0;
+  padding-left: 24px;
+}
+
+.post li {
+  margin: 10px 0;
+}
+
+.post li::marker {
+  color: var(--accent);
+}
+
+.post p a,
+.post li a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.toc {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
+  border-top: 1px solid #ffffff24;
+}
+
+.toc a {
+  padding: 12px 0;
+  border-bottom: 1px solid #ffffff24;
+}
+
+.toc a:hover,
+.top a:hover {
+  color: var(--accent);
+}
+
+.prompt {
+  margin: 20px 0;
+  border: 1px solid #ffffff24;
+  border-radius: 10px;
+  background: var(--mind-bg-2);
+  overflow: hidden;
+}
+
+.promptBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 8px 8px 16px;
+  border-bottom: 1px solid #ffffff24;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.promptBar button {
+  min-width: 84px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--mind-bg);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.prompt pre {
+  padding: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.feedback div {
+  padding: 18px 0;
+  border-bottom: 1px solid #ffffff24;
+}
+
+.feedback dt {
+  font-weight: 600;
+}
+
+.feedback dd {
+  margin-top: 6px;
+  color: var(--mind-dim);
+}
+
+.end {
+  padding-top: 40px;
+}

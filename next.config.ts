@@ -10,6 +10,14 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'd2ol7oe51mr4n9.cloudfront.net' },
     ],
   },
+  async redirects() {
+    // /guide is the short link shared in videos and DMs; /blog has one post so far.
+    return ['/guide', '/blog'].map((source) => ({
+      source,
+      destination: '/blog/edit-videos-with-claude',
+      permanent: false,
+    }))
+  },
   async headers() {
     return [
       {
