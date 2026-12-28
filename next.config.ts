@@ -11,12 +11,12 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
-    // /guide is the short link shared in videos and DMs; /blog has one post so far.
-    return ['/guide', '/blog'].map((source) => ({
-      source,
-      destination: '/blog/edit-videos-with-claude',
-      permanent: false,
-    }))
+    // /guide and /hooks are the short links shared in videos and DMs; /blog goes to the newest post.
+    return [
+      ['/guide', '/blog/edit-videos-with-claude'],
+      ['/hooks', '/blog/video-hooks'],
+      ['/blog', '/blog/video-hooks'],
+    ].map(([source, destination]) => ({ source, destination, permanent: false }))
   },
   async headers() {
     return [
